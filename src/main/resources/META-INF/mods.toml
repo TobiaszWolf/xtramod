@@ -1,0 +1,38 @@
+# See https://docs.minecraftforge.net/en/1.21.x/gettingstarted/modfiles/#modstoml
+# There are lots of things you can do with the mods.toml, and not all fields are included with this MDK
+# References: https://github.com/MinecraftForge/MDKExamples
+
+modLoader="javafml"
+loaderVersion="[61,)"
+license="Minden jog fentartva!"
+#issueTrackerURL="https://github.com/MyOrganization/MyMod/" #optional
+#clientSideOnly=true #optional, default=false
+
+[[mods]]
+modId="xtramod"
+version="1.0.0"
+displayName="Xtramod"
+#updateJSONURL="https://example.com/updates.json" #optional
+#displayURL="https://example.com/" #optional
+#logoFile="xtramod.png" #optional
+#credits="Farkas Tóbiás front & backend, Redenczki Richard backend"
+authors="Farkas Tóbiás, Redenczki Richard"
+#displayTest="MATCH_VERSION" #optional, default=MATCH_VERSION when not clientSideOnly, else IGNORE_ALL_VERSION
+
+description='''Xtramod leírás:.
+Ez a mod egy teszt fázisban van. Jelen pillanatban is fejlesztés alatt áll.
+Legjobb mod ever!!!! SUIIII '''
+
+[[dependencies.xtramod]] #recommended
+    modId="forge"
+    mandatory=true
+    versionRange="[61,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.xtramod]] #recommended
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.21.11,1.22,)"
+    ordering="NONE"
+    side="BOTH"
